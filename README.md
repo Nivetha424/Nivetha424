@@ -32,12 +32,10 @@
 <div align="center">
 
 <img
-  width="380"
-  src="./assets/nivetha-ai-girl.gif"
-  alt="Girl AI developer coding at a futuristic workstation"
+  width="650"
+  src="./nivetha-ai-girl.gif"
+  alt="Nivetha AI Girl Coding Animation"
 />
-
-<br/>
 
 ### Hello, World! I'm Nivetha 👋
 
