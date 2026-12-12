@@ -248,3 +248,14 @@ print(me.my_goal())
 **"Learning today. Building tomorrow. Innovating for the future."**
 
 </div>
+
+<h2 align="center">🐍 MY GITHUB CONTRIBUTION SNAKE</h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Nivetha424/Nivetha424/output/github-snake-dark.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
+</p>
+
