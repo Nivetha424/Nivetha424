@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nivetha | AI Universe</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080512;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+#scene {
+    position: fixed;
+    inset: 0;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 20px;
+    text-align: center;
+    pointer-events: none;
+    z-index: 2;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    letter-spacing: 8px;
+    color: #c49aff;
+    text-shadow: 0 0 20px #853bff;
+}
+
+h2 {
+    color: #00d9ff;
+    letter-spacing: 4px;
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+p {
+    color: #bcb3d8;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.footer {
+    position: fixed;
+    bottom: 25px;
+    width: 100%;
+    text-align: center;
+    color: #00d9ff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    pointer-events: none;
+}
+
+a {
+    color: #c49aff;
+    pointer-events: auto;
+}
+</style>
+</head>
+
+<body>
+
+<div id="scene"></div>
+
+<div class="overlay">
+    <h1>NIVETHA</h1>
+    <h2>ARTIFICIAL INTELLIGENCE & DATA SCIENCE</h2>
+    <p>Welcome to my 3D Developer Universe</p>
+</div>
+
+<div class="footer">
+    DRAG TO ROTATE • EXPLORE MY AI WORLD
+    <br><br>
+    <a href="https://github.com/Nivetha424">
+        EXPLORE MY GITHUB
+    </a>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+const container = document.getElementById("scene");
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color("#080512");
+
+scene.fog = new THREE.Fog("#080512", 12, 35);
+
+const camera = new THREE.PerspectiveCamera(
+    45,
+    window.innerWidth / window.innerHeight,
+    0.1,
+    100
+);
+
+camera.position.set(0, 1, 9);
+
+const renderer = new THREE.WebGLRenderer({
+    antialias: true
+});
+
+renderer.setSize(
+    window.innerWidth,
+    window.innerHeight
+);
+
+renderer.setPixelRatio(
+    Math.min(window.devicePixelRatio, 2)
+);
+
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+container.appendChild(renderer.domElement);
+
+const controls = new OrbitControls(
+    camera,
+    renderer.domElement
+);
+
+controls.enableDamping = true;
+controls.enablePan = false;
+controls.minDistance = 6;
+controls.maxDistance = 13;
+controls.maxPolarAngle = Math.PI * 0.75;
+
+// LIGHTS
+
+const ambient = new THREE.AmbientLight(
+    0xffffff,
+    1.5
+);
+
+scene.add(ambient);
+
+const purpleLight = new THREE.PointLight(
+    0x8a2bff,
+    35,
+    20
+);
+
+purpleLight.position.set(-4, 3, 4);
+scene.add(purpleLight);
+
+const cyanLight = new THREE.PointLight(
+    0x00d9ff,
+    35,
+    20
+);
+
+cyanLight.position.set(4, 2, 3);
+scene.add(cyanLight);
+
+// MATERIALS
+
+const purple = new THREE.MeshStandardMaterial({
+    color: 0x5720a8,
+    metalness: 0.8,
+    roughness: 0.25
+});
+
+const cyan = new THREE.MeshStandardMaterial({
+    color: 0x00d9ff,
+    emissive: 0x00aacc,
+    emissiveIntensity: 2
+});
+
+const dark = new THREE.MeshStandardMaterial({
+    color: 0x171126,
+    metalness: 0.8,
+    roughness: 0.2
+});
+
+// ROBOT GROUP
+
+const robot = new THREE.Group();
+scene.add(robot);
+
+// BODY
+
+const body = new THREE.Mesh(
+    new THREE.BoxGeometry(1.5, 1.8, 0.8),
+    purple
+);
+
+body.position.y = -0.7;
+robot.add(body);
+
+// CHEST LIGHT
+
+const chest = new THREE.Mesh(
+    new THREE.TorusGeometry(0.22, 0.055, 12, 40),
+    cyan
+);
+
+chest.position.set(0, -0.65, 0.44);
+robot.add(chest);
+
+// HEAD
+
+const head = new THREE.Mesh(
+    new THREE.SphereGeometry(0.8, 32, 32),
+    dark
+);
+
+head.position.y = 0.9;
+robot.add(head);
+
+// FACE SCREEN
+
+const face = new THREE.Mesh(
+    new THREE.BoxGeometry(1.05, 0.45, 0.15),
+    purple
+);
+
+face.position.set(0, 0.9, 0.69);
+robot.add(face);
+
+// EYES
+
+for (const x of [-0.27, 0.27]) {
+    const eye = new THREE.Mesh(
+        new THREE.SphereGeometry(0.105, 24, 24),
+        cyan
+    );
+
+    eye.position.set(x, 0.92, 0.79);
+    robot.add(eye);
+}
+
+// ANTENNA
+
+const antenna = new THREE.Mesh(
+    new THREE.CylinderGeometry(
+        0.035, 0.035, 0.4, 16
+    ),
+    cyan
+);
+
+antenna.position.y = 1.78;
+robot.add(antenna);
+
+const antennaBall = new THREE.Mesh(
+    new THREE.SphereGeometry(0.12, 20, 20),
+    cyan
+);
+
+antennaBall.position.y = 2;
+robot.add(antennaBall);
+
+// ARMS
+
+for (const side of [-1, 1]) {
+    const arm = new THREE.Mesh(
+        new THREE.BoxGeometry(0.38, 1.3, 0.4),
+        dark
+    );
+
+    arm.position.set(side * 1.05, -0.65, 0);
+    arm.rotation.z = side * -0.15;
+    robot.add(arm);
+
+    const hand = new THREE.Mesh(
+        new THREE.SphereGeometry(0.23, 20, 20),
+        cyan
+    );
+
+    hand.position.set(side * 1.05, -1.4, 0);
+    robot.add(hand);
+}
+
+// LEGS
+
+for (const side of [-1, 1]) {
+    const leg = new THREE.Mesh(
+        new THREE.BoxGeometry(0.48, 0.9, 0.5),
+        dark
+    );
+
+    leg.position.set(side * 0.4, -2.05, 0);
+    robot.add(leg);
+}
+
+// FLOATING HALO
+
+const halo = new THREE.Mesh(
+    new THREE.TorusGeometry(2.05, 0.025, 12, 100),
+    cyan
+);
+
+halo.rotation.x = Math.PI / 2.4;
+halo.position.y = -0.4;
+robot.add(halo);
+
+// FLOATING PARTICLES
+
+const particleCount = 800;
+const positions = new Float32Array(
+    particleCount * 3
+);
+
+for (let i = 0; i < particleCount; i++) {
+    positions[i * 3] = (Math.random() - 0.5) * 25;
+    positions[i * 3 + 1] = (Math.random() - 0.5) * 18;
+    positions[i * 3 + 2] = (Math.random() - 0.5) * 20;
+}
+
+const particleGeometry = new THREE.BufferGeometry();
+
+particleGeometry.setAttribute(
+    "position",
+    new THREE.BufferAttribute(positions, 3)
+);
+
+const particles = new THREE.Points(
+    particleGeometry,
+    new THREE.PointsMaterial({
+        color: 0x8b61ff,
+        size: 0.035
+    })
+);
+
+scene.add(particles);
+
+// ANIMATION
+
+function animate() {
+    requestAnimationFrame(animate);
+
+    const time = performance.now() * 0.001;
+
+    robot.position.y = Math.sin(time * 1.5) * 0.15;
+
+    robot.rotation.y += 0.002;
+
+    antennaBall.scale.setScalar(
+        1 + Math.sin(time * 4) * 0.12
+    );
+
+    particles.rotation.y += 0.0003;
+
+    controls.update();
+
+    renderer.render(scene, camera);
+}
+
+animate();
+
+// RESPONSIVE
+
+window.addEventListener("resize", () => {
+    camera.aspect =
+        window.innerWidth / window.innerHeight;
+
+    camera.updateProjectionMatrix();
+
+    renderer.setSize(
+        window.innerWidth,
+        window.innerHeight
+    );
+});
+</script>
+
+</body>
+</html>
