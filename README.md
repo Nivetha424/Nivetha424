@@ -1,36 +1,43 @@
-
-<!-- ============================================ -->
-<!--              NIVETHA | GITHUB                -->
-<!--          CYBERPUNK PROFILE README            -->
-<!-- ============================================ -->
-
+ 
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:5B2EFF,100:00D9FF&height=200&section=header&text=NIVETHA&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20DATA%20SCIENCE%20DEVELOPER&descSize=18&descAlignY=55" />
+<!-- ═══════════════════ COSMIC ANIMATED HEADER ═══════════════════ -->
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Nivetha+%F0%9F%91%8B;AI+%26+Data+Science+Student;Exploring+Machine+Learning;Building+Creative+Tech+Projects;Learning+Something+New+Every+Day!" alt="Typing SVG" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:08001F,35:32106B,70:713BCE,100:00D9FF&text=NIVETHA&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%26%20DATA%20SCIENCE&descSize=17&descAlignY=60&animation=fadeIn" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Nivetha424&label=PROFILE+VISITORS&color=8A2BE2&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/Nivetha424?label=FOLLOWERS&style=for-the-badge&color=00D9FF" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=WELCOME+TO+MY+DIGITAL+UNIVERSE;AI+%26+DATA+SCIENCE+STUDENT;EXPLORING+ARTIFICIAL+INTELLIGENCE;BUILDING+IDEAS+INTO+REALITY;THINK.+BUILD.+INNOVATE." alt="Animated typing introduction"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Nivetha424&label=VISITORS&color=8A2BE2&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/Nivetha424?label=FOLLOWERS&style=for-the-badge&color=00D9FF&logo=github"/>
+
+<br/><br/>
+
+<a href="https://github.com/Nivetha424">
+<img src="https://img.shields.io/badge/GitHub-EXPLORE%20MY%20WORLD-171329?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/nivetha-d-b0525b370/">
+<img src="https://img.shields.io/badge/LinkedIn-CONNECT%20WITH%20ME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+## 🌌 ABOUT THE DEVELOPER
 
-<h2 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
-  ABOUT ME
-</h2>
+<div align="center">
 
-<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+### Hello, World! I'm Nivetha 👋
+
+*An aspiring AI Engineer turning curiosity into creativity.*
+
+</div>
 
 ```python
 class Nivetha:
@@ -38,56 +45,53 @@ class Nivetha:
     def __init__(self):
         self.name = "Nivetha"
         self.username = "Nivetha424"
-        self.education = "B.Tech AI & Data Science"
+        self.education = "B.Tech - AI & Data Science"
         self.graduation = 2029
+        self.role = "Aspiring AI Engineer"
 
         self.interests = [
             "Artificial Intelligence",
             "Machine Learning",
             "Data Science",
-            "Creative Problem Solving"
+            "Innovation"
         ]
 
-        self.currently_learning = [
+        self.learning = [
             "Python",
             "Java",
             "Machine Learning",
             "Data Analytics"
         ]
 
-    def my_goal(self):
-        return "Build technology that solves real-world problems!"
+    def my_mission(self):
+        return "Build intelligent solutions for real-world problems."
 
 me = Nivetha()
-print(me.my_goal())
+print(me.my_mission())
 ```
 
 - 🎓 Second-year B.Tech Artificial Intelligence & Data Science student.
-- 🤖 Interested in AI, Machine Learning and Data Analytics.
-- 💡 Love developing creative and meaningful projects.
-- 🌱 Learning programming step by step.
-- 🏆 Participating in hackathons and innovation challenges.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💡 Passionate about creative and meaningful technology projects.
+- 🌱 Continuously improving programming and problem-solving skills.
+- 🏆 Interested in hackathons and innovation challenges.
 - 🎯 Aspiring AI Engineer.
-
-<br clear="right"/>
 
 ---
 
-<!-- TECH STACK -->
-
-<h2 align="center">⚡ TECH UNIVERSE</h2>
+## ⚡ MY TECHNOLOGY UNIVERSE
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js&theme=dark" />
 
-### Tools & Technologies
+### 🛠️ Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=vscode,github,git,mysql,arduino,streamlit&theme=dark" />
 
-### AI & Data Science
+### 🧠 AI & Data Science
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
@@ -98,175 +102,206 @@ print(me.my_goal())
 
 ---
 
-<!-- FEATURED PROJECTS -->
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🌊 HydroGuard</h3>
-
-<div align="center">
-<img src="https://img.shields.io/badge/AI-POWERED-8A2BE2?style=flat-square"/>
-<img src="https://img.shields.io/badge/FLOOD-PREDICTION-00D9FF?style=flat-square"/>
-</div>
-
-**An AI-powered flood prediction and alert system.**
-
-- Predicts potential flood risks.
-- Identifies urban flood-prone areas.
-- Uses rainfall, elevation and drainage data.
-- Provides risk levels and alerts.
-
-**Tech:** Python, Random Forest, Streamlit, QGIS.
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🦯 WalkMate</h3>
-
-<div align="center">
-<img src="https://img.shields.io/badge/AI-ASSISTIVE-8A2BE2?style=flat-square"/>
-<img src="https://img.shields.io/badge/SMART-NAVIGATION-00D9FF?style=flat-square"/>
-</div>
-
-**An assistive navigation concept for visually impaired people.**
-
-- Designed to support safer navigation.
-- Focuses on obstacle awareness.
-- Uses technology to improve independence.
-- Built around a meaningful social-impact idea.
-
-**Tech:** AI, Computer Vision and Navigation concepts.
-
-</td>
-</tr>
-</table>
+## 🚀 PROJECTS FROM MY UNIVERSE
 
 <div align="center">
 
-### More projects coming soon...
+### 🌊 01. HydroGuard
 
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-POWERED-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FLOOD-PREDICTION-00D9FF?style=for-the-badge"/>
+
+**Flood Prediction and Alert System**
+
+An AI-powered project focused on predicting flood risks and providing alerts to support early preparedness.
+
+<img src="https://img.shields.io/badge/FOCUS-ENVIRONMENTAL%20SAFETY-171329?style=flat-square"/>
+
+<br/>
+
+### 🦯 02. WalkMate
+
+<img src="https://img.shields.io/badge/AI-ASSISTIVE%20TECH-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-ACCESSIBILITY-00D9FF?style=for-the-badge"/>
+
+**Blind Navigation System**
+
+An assistive navigation system designed to help visually impaired people navigate their surroundings more safely.
+
+<img src="https://img.shields.io/badge/FOCUS-SOCIAL%20IMPACT-171329?style=flat-square"/>
+
+<br/>
+
+### 🔗 03. GuardianLink
+
+<img src="https://img.shields.io/badge/AI-POWERED-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-CHILD%20SAFETY-00D9FF?style=for-the-badge"/>
+
+**AI-Powered Missing Child Emergency Alert and Recovery Network**
+
+A technology-based project focused on missing-child emergency alerts and recovery support.
+
+<a href="https://github.com/Nivetha424/GuardianLink">
+<img src="https://img.shields.io/badge/VIEW%20GITHUB%20PROJECT-181329?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/>
+
+### 🚁 04. ResQVision
+
+<img src="https://img.shields.io/badge/AI-HUMANITARIAN-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-RESCUE%20TECHNOLOGY-00D9FF?style=for-the-badge"/>
+
+**AI Humanitarian Rescue System**
+
+An AI-based humanitarian rescue project focused on supporting emergency response and rescue operations.
+
+<br/>
+
+### 🌊 05. OceanEye
+
+<img src="https://img.shields.io/badge/AI-MARINE%20TECH-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-OCEAN%20PROTECTION-00D9FF?style=for-the-badge"/>
+
+**Marine Debris Detection**
+
+An AI-based project focused on detecting marine debris to support ocean monitoring and environmental protection.
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-00D9FF?style=for-the-badge"/>
+
+*Five ideas. One passion. Endless possibilities.*
 
 </div>
 
 ---
 
-<!-- ACHIEVEMENTS -->
-
-<h2 align="center">🏆 ACHIEVEMENTS & MILESTONES</h2>
+## 🏆 ACHIEVEMENTS & MILESTONES
 
 <div align="center">
 
 | Achievement | Recognition |
 |:---|:---|
-| Smart India Hackathon 2025 | Top 50 |
+| Smart India Hackathon 2025 | Top 50 team selection |
 | India Innovates 2026 | Round 2 – New Delhi |
-| Cookathon | 2nd Prize |
-| Brochure Making | 2nd Prize |
-| NPTEL Data Analytics with Python | Successfully completed |
+
+<br/>
+
+<img src="https://img.shields.io/badge/INNOVATION-THROUGH%20CREATIVITY-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GOAL-REAL%20WORLD%20IMPACT-00D9FF?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- GITHUB STATS -->
-
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+## 🎓 CERTIFICATIONS & LEARNING
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nivetha424&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BC8CFF&icon_color=00D9FF&text_color=FFFFFF&rank_icon=github" />
+### NPTEL – Data Analytics with Python
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nivetha424&layout=compact&hide_border=true&bg_color=0D1117&title_color=BC8CFF&text_color=FFFFFF" />
+<img src="https://img.shields.io/badge/NPTEL-DATA%20ANALYTICS%20WITH%20PYTHON-8A2BE2?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SCORE-62%25-00D9FF?style=for-the-badge"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Nivetha424&theme=midnight-purple&hide_border=true&background=0D1117&ring=BC8CFF&fire=00D9FF&currStreakLabel=00D9FF" />
+### NPTEL – Programming in Java
+
+<img src="https://img.shields.io/badge/NPTEL-PROGRAMMING%20IN%20JAVA-8A2BE2?style=for-the-badge&logo=java&logoColor=white"/>
+<img src="https://img.shields.io/badge/SCORE-96%25-00D9FF?style=for-the-badge"/>
+
+<br/><br/>
+
+### Unstop – Java Basics
+
+<img src="https://img.shields.io/badge/UNSTOP-JAVA%20BASICS-171329?style=for-the-badge&logo=java&logoColor=white"/>
 
 </div>
 
 ---
 
-<!-- ACTIVITY GRAPH -->
-
-<h2 align="center">⚡ CONTRIBUTION ACTIVITY</h2>
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nivetha424&bg_color=0D1117&color=BC8CFF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nivetha424&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BC8CFF&icon_color=00D9FF&text_color=FFFFFF&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nivetha424&layout=compact&hide_border=true&bg_color=0D1117&title_color=BC8CFF&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Nivetha424&theme=midnight-purple&hide_border=true&background=0D1117&ring=BC8CFF&fire=00D9FF&currStreakLabel=00D9FF"/>
 
 </div>
 
 ---
 
-<!-- CURRENT FOCUS -->
-
-<h2 align="center">🌱 CURRENTLY WORKING ON</h2>
+## ⚡ CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-```text
-[01] Strengthening Java and Python fundamentals
-[02] Learning Machine Learning algorithms
-[03] Exploring Data Analytics
-[04] Building practical AI projects
-[05] Improving problem-solving skills
-```
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nivetha424&bg_color=0D1117&color=BC8CFF&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY"/>
 
 </div>
 
 ---
 
-<!-- CONNECT -->
+## 🌱 CURRENT MISSION
 
-<h2 align="center">🌐 CONNECT WITH ME</h2>
+<div align="center">
+
+| Mission | Focus |
+|:---|:---|
+| 01 | Strengthening Java and Python fundamentals |
+| 02 | Learning Machine Learning algorithms |
+| 03 | Exploring Data Analytics |
+| 04 | Building practical AI projects |
+| 05 | Improving problem-solving skills |
+| 06 | Preparing for internships and hackathons |
+
+</div>
+
+---
+
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://github.com/Nivetha424">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181329?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/nivetha-d-b0525b370/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 ### 💜 THINK. BUILD. INNOVATE. REPEAT.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:5B2EFF,100:10002B&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00D9FF,50:713BCE,100:08001F&section=footer"/>
 
 **"Learning today. Building tomorrow. Innovating for the future."**
 
 </div>
 
-<h2 align="center">🐍 MY GITHUB CONTRIBUTION SNAKE</h2>
+---
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Nivetha424/Nivetha424/output/github-snake-dark.svg"
-    width="100%"
-    alt="GitHub Contribution Snake"
-  />
-</p>
+## 🐍 MY GITHUB CONTRIBUTION SNAKE
 
-<h2 align="center">💜 MY 3D CONTRIBUTION GRAPH</h2>
+<div align="center">
 
-<p align="center">
-  <img
-    src="./profile-3d-contrib/profile-night-view.svg"
-    width="100%"
-    alt="3D GitHub Contributions"
-  />
-</p>
+<img width="100%" src="https://raw.githubusercontent.com/Nivetha424/Nivetha424/output/github-snake-dark.svg" alt="GitHub contribution snake"/>
 
+</div>
 
+---
+
+## 💜 MY 3D CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D GitHub contribution graph"/>
+
+</div>
