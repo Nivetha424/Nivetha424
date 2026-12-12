@@ -1,10 +1,10 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nivetha | AI Universe</title>
+<title>Nivetha | 3D AI Universe</title>
 
 <style>
 * {
@@ -13,63 +13,284 @@
     box-sizing: border-box;
 }
 
+:root {
+    --purple: #b77aff;
+    --cyan: #00e5ff;
+    --bg: #080512;
+    --glass: rgba(23, 12, 43, 0.78);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background: #080512;
+    background: var(--bg);
     color: white;
     font-family: Arial, sans-serif;
-    overflow: hidden;
+    overflow-x: hidden;
+    min-height: 100vh;
 }
 
 #scene {
     position: fixed;
     inset: 0;
+    z-index: 0;
 }
 
-.overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    padding: 35px 20px;
-    text-align: center;
-    pointer-events: none;
+#scene canvas {
+    display: block;
+}
+
+.page {
+    position: relative;
     z-index: 2;
+    min-height: 100vh;
+    pointer-events: none;
 }
 
-h1 {
-    font-size: clamp(35px, 7vw, 65px);
-    letter-spacing: 8px;
-    color: #c49aff;
-    text-shadow: 0 0 20px #853bff;
+.hero {
+    text-align: center;
+    padding: 45px 15px 0;
 }
 
-h2 {
-    color: #00d9ff;
+.hero h1 {
+    font-size: clamp(38px, 7vw, 72px);
+    letter-spacing: 9px;
+    color: #d4adff;
+    text-shadow: 0 0 15px #853bff, 0 0 35px #853bff;
+    animation: glow 3s infinite alternate;
+}
+
+.hero h2 {
+    color: var(--cyan);
+    font-size: clamp(12px, 2vw, 18px);
     letter-spacing: 4px;
     margin-top: 12px;
-    font-size: 17px;
 }
 
-p {
-    color: #bcb3d8;
+.hero p {
+    color: #c9bfdf;
     margin-top: 15px;
     font-size: 14px;
+    letter-spacing: 1px;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #853bff; }
+    to { text-shadow: 0 0 25px #853bff, 0 0 50px #00d9ff; }
+}
+
+.section {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.projects-section {
+    margin-top: 48vh;
+    padding-bottom: 35px;
+}
+
+.section-title {
+    font-size: clamp(24px, 4vw, 34px);
+    color: var(--cyan);
+    letter-spacing: 4px;
+    text-shadow: 0 0 15px #00d9ff;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #c3b6dc;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: var(--glass);
+    border: 1px solid rgba(0, 217, 255, 0.5);
+    border-radius: 12px;
+    padding: 13px 24px;
+    min-width: 125px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.12);
+}
+
+.stat-card strong {
+    display: block;
+    color: var(--cyan);
+    font-size: 23px;
+}
+
+.stat-card span {
+    color: #c8bddc;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.project-card {
+    position: relative;
+    text-align: left;
+    padding: 22px;
+    min-height: 190px;
+    background: linear-gradient(
+        145deg,
+        rgba(45, 20, 75, 0.92),
+        rgba(10, 15, 35, 0.92)
+    );
+    border: 1px solid rgba(170, 100, 255, 0.65);
+    border-radius: 17px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 0 18px rgba(130, 50, 255, 0.15);
+    pointer-events: auto;
+    transition: 0.35s ease;
+    animation: appear 0.7s ease both;
+    overflow: hidden;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+    transition: 0.6s;
+}
+
+.project-card:hover::before {
+    left: 100%;
+}
+
+.project-card:hover {
+    transform: translateY(-9px) scale(1.02);
+    border-color: var(--cyan);
+    box-shadow: 0 0 25px rgba(0, 217, 255, 0.25);
+}
+
+.project-icon {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    color: #d7b6ff;
+    font-size: 19px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.project-card p {
+    color: #c2b9d5;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+    overflow-wrap: anywhere;
+}
+
+.language {
+    display: inline-block;
+    color: var(--cyan);
+    border: 1px solid rgba(0, 217, 255, 0.5);
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 11px;
+    margin-top: 13px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--cyan);
+    font-size: 12px;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.project-link:hover {
+    color: white;
+    text-shadow: 0 0 10px var(--cyan);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.status {
+    color: #c7badc;
+    font-size: 13px;
+    padding: 25px;
+}
+
+.status.error {
+    color: #ff9cae;
 }
 
 .footer {
-    position: fixed;
-    bottom: 25px;
-    width: 100%;
     text-align: center;
-    color: #00d9ff;
-    font-size: 13px;
+    padding: 25px 15px 35px;
+    color: var(--cyan);
+    font-size: 12px;
     letter-spacing: 2px;
-    pointer-events: none;
 }
 
-a {
-    color: #c49aff;
+.footer a {
+    color: #d4adff;
+    text-decoration: none;
     pointer-events: auto;
+}
+
+.footer a:hover {
+    color: var(--cyan);
+}
+
+@media(max-width: 600px) {
+    .hero {
+        padding-top: 35px;
+    }
+
+    .hero h1 {
+        letter-spacing: 5px;
+    }
+
+    .hero h2 {
+        letter-spacing: 2px;
+    }
+
+    .projects-section {
+        margin-top: 45vh;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        min-width: 95px;
+        padding: 12px;
+    }
 }
 </style>
 </head>
@@ -78,18 +299,57 @@ a {
 
 <div id="scene"></div>
 
-<div class="overlay">
-    <h1>NIVETHA</h1>
-    <h2>ARTIFICIAL INTELLIGENCE & DATA SCIENCE</h2>
-    <p>Welcome to my 3D Developer Universe</p>
-</div>
+<div class="page">
 
-<div class="footer">
-    DRAG TO ROTATE • EXPLORE MY AI WORLD
-    <br><br>
-    <a href="https://github.com/Nivetha424">
-        EXPLORE MY GITHUB
-    </a>
+    <header class="hero">
+        <h1>NIVETHA</h1>
+        <h2>ARTIFICIAL INTELLIGENCE & DATA SCIENCE</h2>
+        <p>Welcome to my 3D Developer Universe ✨</p>
+    </header>
+
+    <section class="section projects-section">
+
+        <h2 class="section-title">MY DIGITAL UNIVERSE</h2>
+        <p class="section-subtitle">
+            Exploring ideas • Building projects • Creating impact
+        </p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <strong id="repoCount">--</strong>
+                <span>REPOSITORIES</span>
+            </div>
+
+            <div class="stat-card">
+                <strong id="followers">--</strong>
+                <span>FOLLOWERS</span>
+            </div>
+
+            <div class="stat-card">
+                <strong id="totalStars">--</strong>
+                <span>TOTAL STARS</span>
+            </div>
+        </div>
+
+        <h2 class="section-title">MY PROJECTS</h2>
+        <p class="section-subtitle">
+            Automatically fetched from my GitHub repositories
+        </p>
+
+        <div id="projectGrid" class="project-grid">
+            <div class="status">Loading my GitHub projects...</div>
+        </div>
+
+        <div class="footer">
+            DRAG TO ROTATE • EXPLORE MY AI WORLD
+            <br><br>
+            <a href="https://github.com/Nivetha424" target="_blank" rel="noopener noreferrer">
+                EXPLORE MY GITHUB ↗
+            </a>
+        </div>
+
+    </section>
+
 </div>
 
 <script type="importmap">
@@ -105,11 +365,12 @@ a {
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 
+// 3D SCENE
+
 const container = document.getElementById("scene");
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color("#080512");
-
 scene.fog = new THREE.Fog("#080512", 12, 35);
 
 const camera = new THREE.PerspectiveCamera(
@@ -122,27 +383,17 @@ const camera = new THREE.PerspectiveCamera(
 camera.position.set(0, 1, 9);
 
 const renderer = new THREE.WebGLRenderer({
-    antialias: true
+    antialias: true,
+    alpha: false
 });
 
-renderer.setSize(
-    window.innerWidth,
-    window.innerHeight
-);
-
-renderer.setPixelRatio(
-    Math.min(window.devicePixelRatio, 2)
-);
-
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 
 container.appendChild(renderer.domElement);
 
-const controls = new OrbitControls(
-    camera,
-    renderer.domElement
-);
-
+const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 controls.enablePan = false;
 controls.minDistance = 6;
@@ -151,28 +402,13 @@ controls.maxPolarAngle = Math.PI * 0.75;
 
 // LIGHTS
 
-const ambient = new THREE.AmbientLight(
-    0xffffff,
-    1.5
-);
+scene.add(new THREE.AmbientLight(0xffffff, 1.5));
 
-scene.add(ambient);
-
-const purpleLight = new THREE.PointLight(
-    0x8a2bff,
-    35,
-    20
-);
-
+const purpleLight = new THREE.PointLight(0x8a2bff, 35, 20);
 purpleLight.position.set(-4, 3, 4);
 scene.add(purpleLight);
 
-const cyanLight = new THREE.PointLight(
-    0x00d9ff,
-    35,
-    20
-);
-
+const cyanLight = new THREE.PointLight(0x00d9ff, 35, 20);
 cyanLight.position.set(4, 2, 3);
 scene.add(cyanLight);
 
@@ -196,72 +432,52 @@ const dark = new THREE.MeshStandardMaterial({
     roughness: 0.2
 });
 
-// ROBOT GROUP
+// ROBOT
 
 const robot = new THREE.Group();
 scene.add(robot);
 
-// BODY
-
-const body = new THREE.Mesh(
+const robotBody = new THREE.Mesh(
     new THREE.BoxGeometry(1.5, 1.8, 0.8),
     purple
 );
-
-body.position.y = -0.7;
-robot.add(body);
-
-// CHEST LIGHT
+robotBody.position.y = -0.7;
+robot.add(robotBody);
 
 const chest = new THREE.Mesh(
     new THREE.TorusGeometry(0.22, 0.055, 12, 40),
     cyan
 );
-
 chest.position.set(0, -0.65, 0.44);
 robot.add(chest);
-
-// HEAD
 
 const head = new THREE.Mesh(
     new THREE.SphereGeometry(0.8, 32, 32),
     dark
 );
-
 head.position.y = 0.9;
 robot.add(head);
-
-// FACE SCREEN
 
 const face = new THREE.Mesh(
     new THREE.BoxGeometry(1.05, 0.45, 0.15),
     purple
 );
-
 face.position.set(0, 0.9, 0.69);
 robot.add(face);
-
-// EYES
 
 for (const x of [-0.27, 0.27]) {
     const eye = new THREE.Mesh(
         new THREE.SphereGeometry(0.105, 24, 24),
         cyan
     );
-
     eye.position.set(x, 0.92, 0.79);
     robot.add(eye);
 }
 
-// ANTENNA
-
 const antenna = new THREE.Mesh(
-    new THREE.CylinderGeometry(
-        0.035, 0.035, 0.4, 16
-    ),
+    new THREE.CylinderGeometry(0.035, 0.035, 0.4, 16),
     cyan
 );
-
 antenna.position.y = 1.78;
 robot.add(antenna);
 
@@ -269,18 +485,14 @@ const antennaBall = new THREE.Mesh(
     new THREE.SphereGeometry(0.12, 20, 20),
     cyan
 );
-
 antennaBall.position.y = 2;
 robot.add(antennaBall);
-
-// ARMS
 
 for (const side of [-1, 1]) {
     const arm = new THREE.Mesh(
         new THREE.BoxGeometry(0.38, 1.3, 0.4),
         dark
     );
-
     arm.position.set(side * 1.05, -0.65, 0);
     arm.rotation.z = side * -0.15;
     robot.add(arm);
@@ -289,40 +501,33 @@ for (const side of [-1, 1]) {
         new THREE.SphereGeometry(0.23, 20, 20),
         cyan
     );
-
     hand.position.set(side * 1.05, -1.4, 0);
     robot.add(hand);
 }
-
-// LEGS
 
 for (const side of [-1, 1]) {
     const leg = new THREE.Mesh(
         new THREE.BoxGeometry(0.48, 0.9, 0.5),
         dark
     );
-
     leg.position.set(side * 0.4, -2.05, 0);
     robot.add(leg);
 }
 
-// FLOATING HALO
+// HALO
 
 const halo = new THREE.Mesh(
     new THREE.TorusGeometry(2.05, 0.025, 12, 100),
     cyan
 );
-
 halo.rotation.x = Math.PI / 2.4;
 halo.position.y = -0.4;
 robot.add(halo);
 
-// FLOATING PARTICLES
+// PARTICLES
 
 const particleCount = 800;
-const positions = new Float32Array(
-    particleCount * 3
-);
+const positions = new Float32Array(particleCount * 3);
 
 for (let i = 0; i < particleCount; i++) {
     positions[i * 3] = (Math.random() - 0.5) * 25;
@@ -331,7 +536,6 @@ for (let i = 0; i < particleCount; i++) {
 }
 
 const particleGeometry = new THREE.BufferGeometry();
-
 particleGeometry.setAttribute(
     "position",
     new THREE.BufferAttribute(positions, 3)
@@ -355,7 +559,6 @@ function animate() {
     const time = performance.now() * 0.001;
 
     robot.position.y = Math.sin(time * 1.5) * 0.15;
-
     robot.rotation.y += 0.002;
 
     antennaBall.scale.setScalar(
@@ -363,7 +566,6 @@ function animate() {
     );
 
     particles.rotation.y += 0.0003;
-
     controls.update();
 
     renderer.render(scene, camera);
@@ -371,20 +573,112 @@ function animate() {
 
 animate();
 
-// RESPONSIVE
+// RESPONSIVE 3D SCENE
 
 window.addEventListener("resize", () => {
-    camera.aspect =
-        window.innerWidth / window.innerHeight;
-
+    camera.aspect = window.innerWidth / window.innerHeight;
     camera.updateProjectionMatrix();
 
-    renderer.setSize(
-        window.innerWidth,
-        window.innerHeight
-    );
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 });
+
+// AUTOMATIC GITHUB PROJECTS
+
+const username = "Nivetha424";
+
+const projectGrid = document.getElementById("projectGrid");
+
+async function loadGitHubProjects() {
+    try {
+        const [userResponse, reposResponse] = await Promise.all([
+            fetch(`https://api.github.com/users/${username}`),
+            fetch(`https://api.github.com/users/${username}/repos?type=owner&sort=updated&per_page=100`)
+        ]);
+
+        if (!userResponse.ok || !reposResponse.ok) {
+            throw new Error("GitHub API could not load the repositories.");
+        }
+
+        const user = await userResponse.json();
+        const repositories = await reposResponse.json();
+
+        document.getElementById("repoCount").textContent =
+            user.public_repos;
+
+        document.getElementById("followers").textContent =
+            user.followers;
+
+        const totalStars = repositories.reduce(
+            (total, repo) => total + repo.stargazers_count,
+            0
+        );
+
+        document.getElementById("totalStars").textContent =
+            totalStars;
+
+        // Hide the profile README repository from project cards.
+        const projects = repositories.filter(repo =>
+            repo.name.toLowerCase() !== username.toLowerCase()
+        );
+
+        projectGrid.replaceChildren();
+
+        if (projects.length === 0) {
+            projectGrid.innerHTML =
+                '<div class="status">No public projects found yet.</div>';
+            return;
+        }
+
+        projects.forEach((repo, index) => {
+            const card = document.createElement("article");
+            card.className = "project-card";
+            card.style.animationDelay = `${index * 0.08}s`;
+
+            const icon = document.createElement("div");
+            icon.className = "project-icon";
+            icon.textContent = "✦";
+
+            const title = document.createElement("h3");
+            title.textContent = repo.name;
+
+            const description = document.createElement("p");
+            description.textContent =
+                repo.description || "Explore this project on GitHub.";
+
+            const language = document.createElement("span");
+            language.className = "language";
+            language.textContent = repo.language || "Project";
+
+            const link = document.createElement("a");
+            link.className = "project-link";
+            link.href = repo.html_url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "EXPLORE PROJECT ↗";
+
+            card.append(icon, title, description, language, link);
+            projectGrid.appendChild(card);
+        });
+
+    } catch (error) {
+        projectGrid.replaceChildren();
+
+        const message = document.createElement("div");
+        message.className = "status error";
+        message.textContent =
+            "Unable to load projects. Please refresh the page or check your internet connection.";
+
+        projectGrid.appendChild(message);
+
+        console.error(error);
+    }
+}
+
+loadGitHubProjects();
+
 </script>
 
 </body>
 </html>
+```
