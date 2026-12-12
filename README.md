@@ -31,7 +31,13 @@
 
 <div align="center">
 
-<img width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img
+  width="380"
+  src="./assets/nivetha-ai-girl.gif"
+  alt="Girl AI developer coding at a futuristic workstation"
+/>
+
+<br/>
 
 ### Hello, World! I'm Nivetha 👋
 
